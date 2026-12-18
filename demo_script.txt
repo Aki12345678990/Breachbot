@@ -1,0 +1,14 @@
+# AI-Powered Web Vulnerability Scanner - Demo Script
+
+## Overview:
+This script demonstrates how to use the AI-powered web vulnerability scanner to test the security of a website. It will guide you through running the tool, from setting up the environment to viewing the results of a scan.
+
+## Steps:
+
+1. **Set Up Virtual Environment:**
+   Make sure you have Python 3.x installed. Then, create and activate a virtual environment.
+
+   ```bash
+   python3 -m venv venv
+   source venv/bin/activate  # For macOS/Linux
+   venv\Scripts\activate     # For Windows

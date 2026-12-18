@@ -1,0 +1,58 @@
+
+---
+
+### Now, let's proceed with `deploy_guide.txt`:
+
+The `deploy_guide.txt` file should explain how to deploy the tool on a server or cloud platform (like Streamlit Cloud or Heroku). Here's an example:
+
+### Contents of `deploy_guide.txt` (suggestion):
+```txt
+# Deployment Guide for AI-Powered Web Vulnerability Scanner
+
+## Overview:
+This guide explains how to deploy the AI-powered web vulnerability scanner on various platforms, including local servers, cloud platforms, and hosting services.
+
+### Option 1: Deploy on Streamlit Cloud
+
+1. **Set Up Streamlit Cloud:**
+   - Sign up or log in to [Streamlit Cloud](https://share.streamlit.io).
+   - Once logged in, click on "New app" and select your GitHub repository that contains this project.
+
+2. **Configure Environment:**
+   - Streamlit will automatically detect your `requirements.txt` file and install all necessary dependencies.
+   - Ensure your `app.py` file is in the root directory.
+
+3. **Deploy:**
+   - Click "Deploy" and your app will be live in a few minutes.
+
+4. **Access the App:**
+   - Once deployed, you will get a public URL for your app, which you can share with others.
+
+### Option 2: Deploy on Heroku
+
+1. **Create a Heroku Account:**
+   - Sign up or log in to [Heroku](https://www.heroku.com).
+
+2. **Install Heroku CLI:**
+   - Install the [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli) on your machine.
+
+3. **Deploy from GitHub:**
+   - Create a new app on Heroku and link it to your GitHub repository containing the project.
+   - Enable automatic deploys and select the branch to deploy from.
+
+4. **Set Up Environment Variables:**
+   - Add necessary environment variables, such as API keys or database credentials (if applicable).
+
+5. **Deploy:**
+   - Click "Deploy" and Heroku will build and deploy the app.
+
+6. **Access the App:**
+   - Once deployed, your app will be accessible via a public Heroku URL.
+
+### Option 3: Deploy Locally
+
+1. **Clone the Repository:**
+   - Clone this repository to your local machine.
+
+   ```bash
+   git clone https://github.com/yourusername/ai-web-vulnerability-scanner.git

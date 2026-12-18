@@ -1,0 +1,25 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+
+# Local credentials and secrets
+users.json
+.env
+
+# Logs
+*.log
+
+# Scan output
+*.pdf
+vulnerability_report.pdf
+scan_history.json
+benchmark.csv
+report.html
